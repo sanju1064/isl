@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1",
+  "FriendlyName": "SLVS Display",
+  "Description": "Receives resolved sign-language announcement sequences from the Python backend and plays them.",
+  "Category": "Media",
+  "CreatedBy": "",
+  "CanContainContent": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "SLVSDisplay",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

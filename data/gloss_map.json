@@ -1,0 +1,44 @@
+{
+  "_comment": "Thin English->gloss layer. Real ISL needs a grammar pass here; this is the hook for it.",
+  "stopwords": [
+    "is",
+    "are",
+    "the",
+    "a",
+    "an",
+    "at",
+    "on",
+    "of",
+    "to",
+    "will",
+    "be"
+  ],
+  "synonyms": {
+    "arrive": "arriving",
+    "arrives": "arriving",
+    "arrival": "arriving",
+    "depart": "departing",
+    "departs": "departing",
+    "departure": "departing",
+    "pf": "platform",
+    "plat": "platform",
+    "no": "number",
+    "nos": "number",
+    "trains": "train",
+    "attn": "attention",
+    "exp": "express",
+    "cancel": "cancelled",
+    "board": "boarding"
+  },
+  "phrases": {
+    "is arriving on": [
+      "arriving"
+    ],
+    "is running late": [
+      "late"
+    ],
+    "your attention please": [
+      "attention"
+    ]
+  }
+}

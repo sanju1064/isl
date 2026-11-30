@@ -1,0 +1,30 @@
+{
+  "announcement_id": "ANN_1990EC69",
+  "input": "Attention train number 12553 Vaishali Express arriving platform number 1",
+  "sequence": [
+    "/home/claude/sign_sequencer/videos/attention.mp4",
+    "/home/claude/sign_sequencer/videos/train.mp4",
+    "/home/claude/sign_sequencer/videos/number.mp4",
+    "/home/claude/sign_sequencer/videos/1.mp4",
+    "/home/claude/sign_sequencer/videos/2.mp4",
+    "/home/claude/sign_sequencer/videos/5.mp4",
+    "/home/claude/sign_sequencer/videos/5.mp4",
+    "/home/claude/sign_sequencer/videos/3.mp4",
+    "/home/claude/sign_sequencer/videos/V.mp4",
+    "/home/claude/sign_sequencer/videos/A.mp4",
+    "/home/claude/sign_sequencer/videos/I.mp4",
+    "/home/claude/sign_sequencer/videos/S.mp4",
+    "/home/claude/sign_sequencer/videos/H.mp4",
+    "/home/claude/sign_sequencer/videos/A.mp4",
+    "/home/claude/sign_sequencer/videos/L.mp4",
+    "/home/claude/sign_sequencer/videos/I.mp4",
+    "/home/claude/sign_sequencer/videos/Express.mp4",
+    "/home/claude/sign_sequencer/videos/Arriving.mp4",
+    "/home/claude/sign_sequencer/videos/platform.mp4",
+    "/home/claude/sign_sequencer/videos/number.mp4",
+    "/home/claude/sign_sequencer/videos/1.mp4"
+  ],
+  "clip_count": 21,
+  "ready": true,
+  "rendered_file": "/home/claude/sign_sequencer/build/seq_184a872392d9c6dc.mp4"
+}

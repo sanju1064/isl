@@ -1,0 +1,11 @@
+# Runtime
+opencv-python>=4.8,<5.0     # frame-level decoding and display
+
+# External binaries (not pip-installable):
+#   ffmpeg / ffprobe  - clip inspection, normalization, concat rendering
+#
+# The web UI, index, tokenizer, resolver, sequence generator, logging and
+# Unreal bridge use only the Python standard library.
+
+# Optional, development only
+pytest>=7.0

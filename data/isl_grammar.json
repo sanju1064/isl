@@ -1,0 +1,154 @@
+{
+  "_README": [
+    "Vocabulary and word-order rules for the ISL grammar pass.",
+    "",
+    "Every entry here is a hypothesis drawn from published descriptions of",
+    "Indo-Pakistani Sign Language word order. None of it has been validated by",
+    "deaf ISL users, and the railway announcement register is not covered by",
+    "the literature at all. Review with `python cli.py explain \"<sentence>\"`",
+    "and edit this file; no Python changes are needed to alter vocabulary,",
+    "the unsigned-word list, or how a token is categorised.",
+    "",
+    "Categories drive both glossing and clause position:",
+    "  DISCOURSE  opener, stays first",
+    "  TIMEREF    deictic time (today, morning) - fronted to the head\n  TIMEUNIT   hour/minute - part of a quantity, never fronted alone",
+    "  TRANSPORT  the topic noun",
+    "  NUMWORD    the English noun 'number', not separately signed",
+    "  PLACE      locative, moves to just before the verb",
+    "  TRAINTYPE  service class, stays with the name",
+    "  MOTION     verb, moves to clause-final",
+    "  STATUS     predicate, moves to clause-final",
+    "  NEG        follows the predicate",
+    "  QUESTION   clause-final in ISL wh-questions",
+    "time_markers are unsigned prepositions that still mark structure: 'at 5 30' makes 5 30 a clock time, which is fronted; '30 minutes' is a duration, which stays attached to the predicate. Getting this wrong makes a clock time read as part of the train number.",
+    "Anything unlisted is NAME (fingerspelled or looked up as a word).",
+    "Anything numeric is DIGIT."
+  ],
+  "options": {
+    "drop_number_word": true,
+    "_drop_number_word_note": "TRAIN 1-2-5-5-3 rather than TRAIN NUMBER 1-2-5-5-3. Confidence: medium. Verify before deployment."
+  },
+  "unsigned": [
+    "is",
+    "are",
+    "am",
+    "was",
+    "were",
+    "be",
+    "will",
+    "shall",
+    "has",
+    "have",
+    "a",
+    "an",
+    "the",
+    "at",
+    "on",
+    "in",
+    "to",
+    "from",
+    "of",
+    "for",
+    "by",
+    "with",
+    "please",
+    "kindly",
+    "your"
+  ],
+  "categories": {
+    "DISCOURSE": {
+      "attention": "attention",
+      "announcement": "attention"
+    },
+    "TRANSPORT": {
+      "train": "train",
+      "trains": "train",
+      "coach": "coach",
+      "bogie": "coach"
+    },
+    "NUMWORD": {
+      "number": "number",
+      "no": "number",
+      "nos": "number"
+    },
+    "PLACE": {
+      "platform": "platform",
+      "pf": "platform",
+      "plat": "platform",
+      "station": "station"
+    },
+    "TRAINTYPE": {
+      "express": "express",
+      "exp": "express",
+      "superfast": "express",
+      "mail": "express",
+      "passenger": "train",
+      "rajdhani": "express",
+      "shatabdi": "express"
+    },
+    "MOTION": {
+      "arriving": "arrive",
+      "arrives": "arrive",
+      "arrive": "arrive",
+      "arrival": "arrive",
+      "coming": "arrive",
+      "departing": "depart",
+      "departs": "depart",
+      "depart": "depart",
+      "departure": "depart",
+      "leaving": "depart",
+      "boarding": "board"
+    },
+    "STATUS": {
+      "late": "late",
+      "delayed": "late",
+      "running": "late",
+      "cancelled": "cancel",
+      "canceled": "cancel",
+      "cancel": "cancel",
+      "diverted": "divert",
+      "rescheduled": "reschedule"
+    },
+    "NEG": {
+      "not": "not",
+      "never": "not",
+      "cannot": "not"
+    },
+    "QUESTION": {
+      "when": "when",
+      "where": "where",
+      "which": "which",
+      "what": "what",
+      "why": "why"
+    },
+    "TIMEREF": {
+      "today": "today",
+      "tomorrow": "tomorrow",
+      "now": "now",
+      "morning": "morning",
+      "evening": "evening",
+      "night": "night",
+      "am": "morning",
+      "pm": "evening"
+    },
+    "TIMEUNIT": {
+      "hour": "hour",
+      "hours": "hour",
+      "oclock": "hour",
+      "minute": "minute",
+      "minutes": "minute"
+    }
+  },
+  "time_markers": [
+    "at",
+    "by",
+    "from",
+    "around"
+  ],
+  "predicate_collocations": {
+    "running late": "late",
+    "running right time": "ontime",
+    "on time": "ontime",
+    "is cancelled": "cancel"
+  }
+}

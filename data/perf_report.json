@@ -1,0 +1,49 @@
+{
+  "input": "Attention train number 12553 Vaishali Express arriving platform number 1",
+  "clips": 21,
+  "generation_ms": [
+    0.2081510000380149,
+    0.27612499991391815,
+    0.18804400008320954,
+    0.18955100006223802,
+    0.1605690000587856,
+    0.19492399997034227,
+    0.1829720000614543,
+    0.18280799997683062,
+    0.22265600000537233,
+    0.20166899992091203,
+    0.1586060000136058,
+    0.2042559999608784,
+    0.18722000004345318,
+    0.16634799999337702,
+    0.18970899998294044,
+    0.16885299999103154,
+    0.1598799999555922,
+    0.16789799997241062,
+    0.1856169999427948,
+    0.17131599997810554
+  ],
+  "clip_list_playback": {
+    "clips": 21,
+    "frames_shown": 441,
+    "frames_dropped": 0,
+    "mean_frame_interval_ms": 33.335,
+    "buffer_starvations": 0,
+    "startup_ms": 368.09,
+    "total_seconds": 14.7,
+    "mean_transition_ms": 33.305,
+    "worst_transition_ms": 33.334
+  },
+  "concat_playback": {
+    "clips": 1,
+    "frames_shown": 441,
+    "frames_dropped": 0,
+    "mean_frame_interval_ms": 33.333,
+    "buffer_starvations": 0,
+    "startup_ms": 86.15,
+    "total_seconds": 14.7,
+    "mean_transition_ms": 0.0,
+    "worst_transition_ms": 0.0
+  },
+  "render_ms": 0.4940799999531009
+}

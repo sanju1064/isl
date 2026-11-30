@@ -1,0 +1,59 @@
+2026-10-01 19:20:17,268 INFO    slvs.index indexed 52 clips from C:\Users\Sanjeev\Downloads\files (5)\sign_sequencer\sign_sequencer\videos in 11.3 ms
+2026-10-01 19:20:17,270 DEBUG   slvs.index index cache written to C:\Users\Sanjeev\Downloads\files (5)\sign_sequencer\sign_sequencer\data\video_index.json
+2026-10-01 19:20:17,289 INFO    slvs.resolver gloss map: 15 synonyms, 11 stopwords, 3 phrase rewrites
+2026-10-01 19:20:17,310 INFO    slvs.grammar grammar rules: 60 lexicon entries, 25 unsigned words
+2026-10-01 19:20:42,757 DEBUG   slvs.web 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-10-01 19:20:42,893 DEBUG   slvs.web 127.0.0.1 - "GET /api/status HTTP/1.1" 200 -
+2026-10-01 19:20:43,130 DEBUG   slvs.web 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+2026-10-01 19:20:47,474 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'arriving', 'platform', 'number', '1']
+2026-10-01 19:20:47,476 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-01 19:20:47,477 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-01 19:20:47,500 INFO    slvs.sequence ANN_51B3BD43: 10 tokens -> 21 clips in 5.83 ms (READY)
+2026-10-01 19:20:55,135 DEBUG   slvs.web 127.0.0.1 - "POST /api/sequence HTTP/1.1" 200 -
+2026-10-01 19:21:12,922 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'arriving', 'platform', 'number', '1']
+2026-10-01 19:21:12,923 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-01 19:21:12,924 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-01 19:21:12,937 INFO    slvs.sequence ANN_1DDA294D: 10 tokens -> 21 clips in 3.17 ms (READY)
+2026-10-01 19:21:14,025 INFO    slvs.concat concat (copy) produced seq_ab08b8be74415403.mp4 in 1032.4 ms
+2026-10-01 19:21:14,030 DEBUG   slvs.web 127.0.0.1 - "POST /api/render HTTP/1.1" 200 -
+2026-10-01 19:21:14,393 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-01 19:24:55,971 INFO    slvs.index indexed 52 clips from C:\Users\Sanjeev\Downloads\files (5)\sign_sequencer\sign_sequencer\videos in 25.5 ms
+2026-10-01 19:24:55,976 DEBUG   slvs.index index cache written to C:\Users\Sanjeev\Downloads\files (5)\sign_sequencer\sign_sequencer\data\video_index.json
+2026-10-01 19:24:55,979 INFO    slvs.resolver gloss map: 15 synonyms, 11 stopwords, 3 phrase rewrites
+2026-10-01 19:24:55,981 INFO    slvs.grammar grammar rules: 60 lexicon entries, 25 unsigned words
+2026-10-01 19:25:12,563 DEBUG   slvs.web 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-10-01 19:25:17,649 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'arriving', 'platform', 'number', '1']
+2026-10-01 19:25:17,651 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-01 19:25:17,653 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-01 19:25:17,668 INFO    slvs.sequence ANN_329EB79E: 10 tokens -> 21 clips in 4.48 ms (READY)
+2026-10-01 19:25:17,681 INFO    slvs.concat concat cache hit: seq_ab08b8be74415403.mp4
+2026-10-01 19:25:18,554 INFO    slvs.web play ANN_329EB79E: 21 clips, 14.7s, cached
+2026-10-01 19:25:18,556 DEBUG   slvs.web 127.0.0.1 - "POST /api/play HTTP/1.1" 200 -
+2026-10-01 19:25:19,067 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-01 19:26:39,742 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express is arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'is', 'arriving', 'platform', 'number', '1']
+2026-10-01 19:26:39,744 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-01 19:26:39,746 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-01 19:26:39,766 INFO    slvs.sequence ANN_49E904A3: 11 tokens -> 21 clips in 5.60 ms (READY)
+2026-10-01 19:26:39,777 INFO    slvs.concat concat cache hit: seq_ab08b8be74415403.mp4
+2026-10-01 19:26:40,324 INFO    slvs.web play ANN_49E904A3: 21 clips, 14.7s, cached
+2026-10-01 19:26:40,328 DEBUG   slvs.web 127.0.0.1 - "POST /api/play HTTP/1.1" 200 -
+2026-10-01 19:26:40,475 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-01 19:27:28,526 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express will be arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'will', 'be', 'arriving', 'platform', 'number', '1']
+2026-10-01 19:27:28,526 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-01 19:27:28,527 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-01 19:27:28,539 INFO    slvs.sequence ANN_BB3D8DED: 12 tokens -> 21 clips in 1.77 ms (READY)
+2026-10-01 19:27:28,546 INFO    slvs.concat concat cache hit: seq_ab08b8be74415403.mp4
+2026-10-01 19:27:28,866 INFO    slvs.web play ANN_BB3D8DED: 21 clips, 14.7s, cached
+2026-10-01 19:27:28,867 DEBUG   slvs.web 127.0.0.1 - "POST /api/play HTTP/1.1" 200 -
+2026-10-02 08:43:38,001 DEBUG   slvs.tokenizer tokenized 'Attention train number 12553 Vaishali Express will be arriving platform number 1' -> ['attention', 'train', 'number', '12553', 'vaishali', 'express', 'will', 'be', 'arriving', 'platform', 'number', '1']
+2026-10-02 08:43:38,008 DEBUG   slvs.numbers number '12553' resolved by rule 'digit_split'
+2026-10-02 08:43:38,011 DEBUG   slvs.numbers number '1' resolved by rule 'whole_number'
+2026-10-02 08:43:38,026 INFO    slvs.sequence ANN_4BF45AEB: 12 tokens -> 21 clips in 22.18 ms (READY)
+2026-10-02 08:43:38,041 INFO    slvs.concat concat cache hit: seq_ab08b8be74415403.mp4
+2026-10-02 08:43:38,549 INFO    slvs.web play ANN_4BF45AEB: 21 clips, 14.7s, cached
+2026-10-02 08:43:38,551 DEBUG   slvs.web 127.0.0.1 - "POST /api/play HTTP/1.1" 200 -
+2026-10-02 08:43:38,591 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-02 08:57:43,879 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-02 08:58:31,178 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-02 09:02:01,997 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
+2026-10-02 09:35:06,409 DEBUG   slvs.web 127.0.0.1 - "GET /media?f=seq_ab08b8be74415403.mp4 HTTP/1.1" 206 -
